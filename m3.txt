@@ -98,7 +98,7 @@ RHK32,http://120.234.44.98:18180/TV00000000000000000017@HHZT$天威hh
 梅州综合,http://120.238.84.45:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
 客家生活,http://120.238.84.45:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 梅县综合,http://120.238.84.45:9901/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&authid=0
-给阿嫲的等待,
+给阿嫲的等待,http://127.0.0.1:9978/file/自选直播源/lv_0_20261020131110.mp4
 港台频道,#genre#http://127.0.0.1:9978/file/自选直播源/lv_0_20261020131110.mp4
 TVBPlus,https://cdn3.indevs.in/stream/tvb/tvbp/
 TVBPlus,https://cdn3.indevs.in/stream/tvb/tvbp/stream_0.php?u=admin&p=69fe3eb1f0b037bc2479cb4fbd56551848343f071f939422ef250f04f68b4cee&uid=
