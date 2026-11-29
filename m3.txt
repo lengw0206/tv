@@ -143,6 +143,49 @@ CCTV14,http://gslbserv.itv.cmvideo.cn:80/8203666801302077036/1.m3u8?channel-id=y
 CCTV15,http://59.172.112.202:8000/hls/15/index.m3u8
 曾老视频,#genre#
 01谈易经为求善始善终,/mnt/usb/7E90BF0990BEC6C5/IPTV/01谈易经为求善始善终.MP4
+02谈易经为求善始善终,/mnt/usb/7E90BF0990BEC6C5/IPTV/02谈易经为求善始善终.MP4
+03人人在世都虚以待位,/mnt/usb/7E90BF0990BEC6C5/IPTV/03人人在世都虚以待位.MP4
+04人人在世都虚以待位,/mnt/usb/7E90BF0990BEC6C5/IPTV/04人人在世都虚以待位.MP4
+05不离一阴一阳之谓道,/mnt/usb/7E90BF0990BEC6C5/IPTV/05不离一阴一阳之谓道.MP4
+06不离一阴一阳之谓道,/mnt/usb/7E90BF0990BEC6C5/IPTV/06不离一阴一阳之谓道.MP4
+07中华民族的易经思维,/mnt/usb/7E90BF0990BEC6C5/IPTV/07中华民族的易经思维.MP4
+08中华民族的易经思维,/mnt/usb/7E90BF0990BEC6C5/IPTV/08中华民族的易经思维.MP4
+09易经不全为卜筮的书,/mnt/usb/7E90BF0990BEC6C5/IPTV/09易经不全为卜筮的书.MP4
+10易经不全为卜筮的书,/mnt/usb/7E90BF0990BEC6C5/IPTV/10易经不全为卜筮的书.MP4
+11自然律加上伦理道德,/mnt/usb/7E90BF0990BEC6C5/IPTV/11自然律加上伦理道德.MP4
+12自然律加上伦理道德,/mnt/usb/7E90BF0990BEC6C5/IPTV/12自然律加上伦理道德.MP4
+13认识易经的卦爻符号,/mnt/usb/7E90BF0990BEC6C5/IPTV/13认识易经的卦爻符号.MP4
+14认识易经的卦爻符号,/mnt/usb/7E90BF0990BEC6C5/IPTV/14认识易经的卦爻符号.MP4
+15用九与用六交互作用,/mnt/usb/7E90BF0990BEC6C5/IPTV/15用九与用六交互作用.MP4
+16用九与用六交互作用,/mnt/usb/7E90BF0990BEC6C5/IPTV/16用九与用六交互作用.MP4
+17廿一世纪易学的使命,/mnt/usb/7E90BF0990BEC6C5/IPTV/17廿一世纪易学的使命.MP4
+18廿一世纪易学的使命,/mnt/usb/7E90BF0990BEC6C5/IPTV/18廿一世纪易学的使命.MP4
+19玩赏易经一辈子受用,/mnt/usb/7E90BF0990BEC6C5/IPTV/19玩赏易经一辈子受用.MP4
+20玩赏易经一辈子受用,/mnt/usb/7E90BF0990BEC6C5/IPTV/20玩赏易经一辈子受用.MP4
+易行的中国式管理 (1),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (1).wmv
+易行的中国式管理 (10),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (10).wmv
+易行的中国式管理 (11),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (11).wmv
+易行的中国式管理 (12),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (12).wmv
+易行的中国式管理 (13),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (13).wmv
+易行的中国式管理 (14),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (14).wmv
+易行的中国式管理 (15),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (15).wmv
+易行的中国式管理 (16),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (16).wmv
+易行的中国式管理 (17),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (17).wmv
+易行的中国式管理 (18),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (18).wmv
+易行的中国式管理 (19),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (19).wmv
+易行的中国式管理 (2),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (2).wmv
+易行的中国式管理 (20),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (20).wmv
+易行的中国式管理 (21),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (21).wmv
+易行的中国式管理 (22),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (22).wmv
+易行的中国式管理 (23),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (23).wmv
+易行的中国式管理 (24),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (24).wmv
+易行的中国式管理 (3),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (3).wmv
+易行的中国式管理 (4),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (4).wmv
+易行的中国式管理 (5),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (5).wmv
+易行的中国式管理 (6),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (6).wmv
+易行的中国式管理 (7),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (7).wmv
+易行的中国式管理 (8),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (8).wmv
+易行的中国式管理 (9),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (9).wmv
 演唱会场,#genre#
 刘德华《今日演唱会上》,https://sns-video-default.xhscdn.com/stream/1/110/258/01e8d5752d2b128a010370019981d8805d_258.mp4
 刘德华《今日演唱会中》,https://sns-video-default.xhscdn.com/stream/79/110/258/01e8d575b81a468c4f0370019981d7590e_258.mp4
