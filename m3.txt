@@ -162,30 +162,30 @@ CCTV15,http://59.172.112.202:8000/hls/15/index.m3u8
 18廿一世纪易学的使命,/mnt/usb/7E90BF0990BEC6C5/IPTV/18廿一世纪易学的使命.MP4
 19玩赏易经一辈子受用,/mnt/usb/7E90BF0990BEC6C5/IPTV/19玩赏易经一辈子受用.MP4
 20玩赏易经一辈子受用,/mnt/usb/7E90BF0990BEC6C5/IPTV/20玩赏易经一辈子受用.MP4
-易行的中国式管理 (1),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (1).wmv
-易行的中国式管理 (10),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (10).wmv
-易行的中国式管理 (11),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (11).wmv
-易行的中国式管理 (12),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (12).wmv
-易行的中国式管理 (13),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (13).wmv
-易行的中国式管理 (14),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (14).wmv
-易行的中国式管理 (15),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (15).wmv
-易行的中国式管理 (16),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (16).wmv
-易行的中国式管理 (17),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (17).wmv
-易行的中国式管理 (18),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (18).wmv
-易行的中国式管理 (19),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (19).wmv
-易行的中国式管理 (2),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (2).wmv
-易行的中国式管理 (20),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (20).wmv
-易行的中国式管理 (21),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (21).wmv
-易行的中国式管理 (22),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (22).wmv
-易行的中国式管理 (23),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (23).wmv
-易行的中国式管理 (24),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (24).wmv
-易行的中国式管理 (3),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (3).wmv
-易行的中国式管理 (4),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (4).wmv
-易行的中国式管理 (5),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (5).wmv
-易行的中国式管理 (6),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (6).wmv
-易行的中国式管理 (7),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (7).wmv
-易行的中国式管理 (8),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (8).wmv
-易行的中国式管理 (9),/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (9).wmv
+01中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (1).wmv
+02中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (10).wmv
+03中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (11).wmv
+04中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (12).wmv
+06中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (13).wmv
+07中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (14).wmv
+08中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (15).wmv
+09中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (16).wmv
+10中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (17).wmv
+11中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (18).wmv
+12中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (19).wmv
+13中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (2).wmv
+14中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (20).wmv
+15中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (21).wmv
+16中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (22).wmv
+17中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (23).wmv
+18中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (24).wmv
+19中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (3).wmv
+20中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (4).wmv
+21中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (5).wmv
+22中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (6).wmv
+23中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (7).wmv
+24中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (8).wmv
+25中国式管理,/mnt/usb/7E90BF0990BEC6C5/IPTV/易行的中国式管理 (9).wmv
 演唱会场,#genre#
 刘德华《今日演唱会上》,https://sns-video-default.xhscdn.com/stream/1/110/258/01e8d5752d2b128a010370019981d8805d_258.mp4
 刘德华《今日演唱会中》,https://sns-video-default.xhscdn.com/stream/79/110/258/01e8d575b81a468c4f0370019981d7590e_258.mp4
