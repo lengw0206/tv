@@ -142,7 +142,7 @@ CCTV13,http://59.172.112.202:8000/hls/13/index.m3u8
 CCTV14,http://gslbserv.itv.cmvideo.cn:80/8203666801302077036/1.m3u8?channel-id=ystenlive&Contentid=8203666801302077036&livemode=1&stbId=toShengfen&mode=1
 CCTV15,http://59.172.112.202:8000/hls/15/index.m3u8
 曾老视频,#genre#
-01谈易经为求善始善终,mnt/usb/7E90BF0990BEC6C5/IPVT/01谈易经为求善始善终.MP4
+01谈易经为求善始善终,/mnt/usb/7E90BF0990BEC6C5/IPVT/01谈易经为求善始善终.MP4
 演唱会场,#genre#
 刘德华《今日演唱会上》,https://sns-video-default.xhscdn.com/stream/1/110/258/01e8d5752d2b128a010370019981d8805d_258.mp4
 刘德华《今日演唱会中》,https://sns-video-default.xhscdn.com/stream/79/110/258/01e8d575b81a468c4f0370019981d7590e_258.mp4
